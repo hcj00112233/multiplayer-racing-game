@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>3D 多人赛车</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="top-ui">
+    <div class="ui-row">
+      <label for="nickname">玩家昵称</label>
+      <input type="text" id="nickname" placeholder="输入昵称" maxlength="12" value="玩家1">
+    </div>
+    <div class="ui-row">
+      <span id="conn-status">⚪ 未连接</span>
+      <span id="player-count">当前玩家: 1</span>
+    </div>
+  </div>
+
+  <div id="canvas-container"></div>
+
+  <div id="touch-controls">
+    <button id="btn-left" class="ctrl-btn" aria-label="左转">⬅️</button>
+    <button id="btn-brake" class="ctrl-btn" aria-label="后退">⬇️</button>
+    <button id="btn-gas" class="ctrl-btn" aria-label="前进">⬆️</button>
+    <button id="btn-right" class="ctrl-btn" aria-label="右转">➡️</button>
+  </div>
+
+  <script type="module" src="client.js"></script>
+</body>
+</html>
